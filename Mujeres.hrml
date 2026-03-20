@@ -1,0 +1,43 @@
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Día Internacional de la Mujer 💜</h1>
+    <p>Creado por Michelle Jose Santos</p>
+</header>
+
+<section>
+    <h2>¿Qué se celebra?</h2>
+    <p>El 8 de marzo se conmemora la lucha de las mujeres por sus derechos, igualdad y participación en la sociedad.</p>
+</section>
+
+<section>
+    <h2>Importancia</h2>
+    <p>Este día nos recuerda la importancia del respeto, la igualdad de género y el reconocimiento del papel de las mujeres en la historia.</p>
+</section>
+
+<section>
+    <h2>Imagen representativa</h2>
+    <img src="mujeres.jpg" alt="Día de la Mujer">
+</section>
+
+<section>
+    <h2>Más información</h2>
+    <a href="Mujeres.jpg" target="_blank">
+        Aprende más aquí
+    </a>
+</section>
+
+<section>
+    <h2>Contacto</h2>
+    <p>Correo: jmichellejosesantos754@gmail.com</p>
+</section>
+
+<footer>
+    <p>© 2026 Michelle Jose Santos</p>
+</footer>
+
+</body>
+</html>;
+        
